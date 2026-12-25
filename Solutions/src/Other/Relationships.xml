@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_ya_businesshour" />
+  <EntityRelationship Name="business_unit_ya_medicalinstitution" />
+  <EntityRelationship Name="business_unit_ya_pharmacy" />
+  <EntityRelationship Name="lk_ya_businesshour_createdby" />
+  <EntityRelationship Name="lk_ya_businesshour_modifiedby" />
+  <EntityRelationship Name="lk_ya_medicalinstitution_createdby" />
+  <EntityRelationship Name="lk_ya_medicalinstitution_modifiedby" />
+  <EntityRelationship Name="lk_ya_pharmacy_createdby" />
+  <EntityRelationship Name="lk_ya_pharmacy_modifiedby" />
+  <EntityRelationship Name="owner_ya_businesshour" />
+  <EntityRelationship Name="owner_ya_medicalinstitution" />
+  <EntityRelationship Name="owner_ya_pharmacy" />
+  <EntityRelationship Name="team_ya_businesshour" />
+  <EntityRelationship Name="team_ya_medicalinstitution" />
+  <EntityRelationship Name="team_ya_pharmacy" />
+  <EntityRelationship Name="user_ya_businesshour" />
+  <EntityRelationship Name="user_ya_medicalinstitution" />
+  <EntityRelationship Name="user_ya_pharmacy" />
+  <EntityRelationship Name="ya_BusinessHour_ya_MedicalInstitution_ya_" />
+  <EntityRelationship Name="ya_BusinessHour_ya_Pharmacy_ya_Pharmacy" />
+</EntityRelationships>

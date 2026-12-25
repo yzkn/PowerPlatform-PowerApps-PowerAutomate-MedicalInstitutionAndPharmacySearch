@@ -1,0 +1,357 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<optionset Name="ya_services" localizedName="Services" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <OptionSetType>picklist</OptionSetType>
+  <IsGlobal>1</IsGlobal>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <ExternalTypeName></ExternalTypeName>
+  <displaynames>
+    <displayname description="Services" languagecode="1041" />
+  </displaynames>
+  <options>
+    <option value="100000000" ExternalValue="">
+      <labels>
+        <label description="内科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000001" ExternalValue="">
+      <labels>
+        <label description="外科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000002" ExternalValue="">
+      <labels>
+        <label description="精神科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000003" ExternalValue="">
+      <labels>
+        <label description="アレルギー科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000004" ExternalValue="">
+      <labels>
+        <label description="リウマチ科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000005" ExternalValue="">
+      <labels>
+        <label description="小児科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000006" ExternalValue="">
+      <labels>
+        <label description="皮膚科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000007" ExternalValue="">
+      <labels>
+        <label description="泌尿器科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000008" ExternalValue="">
+      <labels>
+        <label description="産婦人科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000009" ExternalValue="">
+      <labels>
+        <label description="産科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000010" ExternalValue="">
+      <labels>
+        <label description="婦人科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000011" ExternalValue="">
+      <labels>
+        <label description="眼科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000012" ExternalValue="">
+      <labels>
+        <label description="耳鼻咽喉科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000013" ExternalValue="">
+      <labels>
+        <label description="リハビリテーション科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000014" ExternalValue="">
+      <labels>
+        <label description="放射線科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000015" ExternalValue="">
+      <labels>
+        <label description="放射線診断科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000016" ExternalValue="">
+      <labels>
+        <label description="放射線治療科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000017" ExternalValue="">
+      <labels>
+        <label description="病理診断科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000018" ExternalValue="">
+      <labels>
+        <label description="臨床検査科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000019" ExternalValue="">
+      <labels>
+        <label description="救急科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000020" ExternalValue="">
+      <labels>
+        <label description="歯科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000021" ExternalValue="">
+      <labels>
+        <label description="心療内科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000022" ExternalValue="">
+      <labels>
+        <label description="神経内科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000023" ExternalValue="">
+      <labels>
+        <label description="呼吸器外科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000024" ExternalValue="">
+      <labels>
+        <label description="心臓血管外科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000025" ExternalValue="">
+      <labels>
+        <label description="脳神経外科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000026" ExternalValue="">
+      <labels>
+        <label description="整形外科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000027" ExternalValue="">
+      <labels>
+        <label description="形成外科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000028" ExternalValue="">
+      <labels>
+        <label description="美容外科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000029" ExternalValue="">
+      <labels>
+        <label description="小児外科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000030" ExternalValue="">
+      <labels>
+        <label description="矯正歯科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000031" ExternalValue="">
+      <labels>
+        <label description="小児歯科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000032" ExternalValue="">
+      <labels>
+        <label description="歯科口腔外科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000033" ExternalValue="">
+      <labels>
+        <label description="神経科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000034" ExternalValue="">
+      <labels>
+        <label description="呼吸器科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000035" ExternalValue="">
+      <labels>
+        <label description="消化器科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000036" ExternalValue="">
+      <labels>
+        <label description="胃腸科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000037" ExternalValue="">
+      <labels>
+        <label description="循環器科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000038" ExternalValue="">
+      <labels>
+        <label description="性病科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000039" ExternalValue="">
+      <labels>
+        <label description="肛門科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000040" ExternalValue="">
+      <labels>
+        <label description="皮膚泌尿器科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000041" ExternalValue="">
+      <labels>
+        <label description="気管食道科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+    <option value="100000042" ExternalValue="">
+      <labels>
+        <label description="麻酔科" languagecode="1041" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1041" />
+      </Descriptions>
+    </option>
+  </options>
+</optionset>

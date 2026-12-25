@@ -1,0 +1,4 @@
+ya_closeminute: |-
+    =If(!IsBlank(ya_openminute) && Len(ya_endtime) >= 4 && Mid(Substitute(ya_endtime, "：", ":"), Len(ya_endtime) - 2, 1) = ":", Value(Left(Substitute(ya_endtime, "：", ":"), Len(ya_endtime) - 3)) * 60 + Value(Right(ya_endtime, 2)) + If(Value(Left(Substitute(ya_endtime, "：", ":"), Len(ya_endtime) - 3)) * 60 + Value(Right(ya_endtime, 2)) <= ya_openminute, 1440, 0))
+ya_openminute: |-
+    =If(Len(ya_starttime) >= 4 && Mid(Substitute(ya_starttime, "：", ":"), Len(ya_starttime) - 2, 1) = ":", Value(Left(Substitute(ya_starttime, "：", ":"), Len(ya_starttime) - 3)) * 60 + Value(Right(ya_starttime, 2)))

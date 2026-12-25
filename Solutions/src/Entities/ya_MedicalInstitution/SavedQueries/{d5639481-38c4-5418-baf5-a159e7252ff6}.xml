@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{d5639481-38c4-5418-baf5-a159e7252ff6}</savedqueryid>
+    <layoutxml><grid name="resultset" jump="ya_name" select="1" icon="1" preview="1"><row name="result" id="ya_medicalinstitutionid">
+      <cell name="ya_name" width="220" /><cell name="ya_servicelist" width="220" /><cell name="ya_services" width="110" /><cell name="ya_address" width="240" /><cell name="ya_phoneday" width="130" /><cell name="ya_closeddays" width="220" />
+    </row></grid></layoutxml>
+    <querytype>0</querytype>
+    <fetchxml><fetch version="1.0" mapping="logical"><entity name="ya_medicalinstitution">
+      <attribute name="ya_medicalinstitutionid" /><attribute name="ya_name" /><attribute name="ya_servicelist" /><attribute name="ya_services" /><attribute name="ya_address" /><attribute name="ya_phoneday" /><attribute name="ya_closeddays" />
+      <filter type="and"><condition attribute="statecode" operator="eq" value="0" /><filter type="or"><condition attribute="ya_services" operator="eq" value="100000012" /><condition attribute="ya_servicelist" operator="contain-values"><value>100000012</value></condition></filter></filter>
+      <order attribute="ya_name" descending="false" />
+    </entity></fetch></fetchxml>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <LocalizedNames><LocalizedName description="診療科目: 耳鼻咽喉科" languagecode="1041" /></LocalizedNames>
+  </savedquery>
+</savedqueries>
