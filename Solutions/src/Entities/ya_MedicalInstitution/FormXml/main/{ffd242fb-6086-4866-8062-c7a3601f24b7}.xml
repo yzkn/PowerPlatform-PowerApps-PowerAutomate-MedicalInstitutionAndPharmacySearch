@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{ffd242fb-6086-4866-8062-c7a3601f24b7}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab verticallayout="true" id="{cfcc1b0d-57cc-48a0-91e5-c239bc703e59}" IsUserDefined="1">
+          <labels>
+            <label description="全般" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{0416f69a-581a-4474-94e0-1464f5f545c8}">
+                  <labels>
+                    <label description="全般" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{40f028ca-d8cd-4e4e-8e21-47f2b64eae7e}">
+                        <labels>
+                          <label description="医療機関名" languagecode="1041" />
+                        </labels>
+                        <control id="ya_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ya_name" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{5bc61191-aa81-41ab-831c-511e0a75ac79}" visible="false">
+                        <labels>
+                          <label description="所有者" languagecode="1041" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{c1172446-c4fe-4e45-befa-f793560211b1}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="医療機関名カナ" languagecode="1041" />
+                        </labels>
+                        <control id="ya_namekana" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_namekana" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{13416113-7870-4dd1-b8fc-3a3dbd1b532f}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="郵便番号" languagecode="1041" />
+                        </labels>
+                        <control id="ya_postalcode" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_postalcode" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{5ef07a55-945d-4bfc-9931-f9f68c86e278}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="住所" languagecode="1041" />
+                        </labels>
+                        <control id="ya_address" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_address" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{295309c7-458b-4d6d-855a-406d8d518a58}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="住所カナ" languagecode="1041" />
+                        </labels>
+                        <control id="ya_addresskana" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_addresskana" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{23cf9af6-cfbd-5385-8e01-ca8fcee4aa9c}" locklevel="0" colspan="1" rowspan="1">
+                        <labels><label description="緯度" languagecode="1041" /></labels>
+                        <control id="ya_latitude" classid="{C3EFE0C3-0EC6-42BE-8349-CBD9079DFD8E}" datafieldname="ya_latitude" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{2ff58d2e-7d51-5ae7-8125-3ce0e41e43a6}" locklevel="0" colspan="1" rowspan="1">
+                        <labels><label description="経度" languagecode="1041" /></labels>
+                        <control id="ya_longitude" classid="{C3EFE0C3-0EC6-42BE-8349-CBD9079DFD8E}" datafieldname="ya_longitude" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{612e4c8f-d1c1-4a25-a4b7-0f72e2b93a72}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="電話番号（昼）" languagecode="1041" />
+                        </labels>
+                        <control id="ya_phoneday" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_phoneday" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{2d196379-f03d-42a3-85c4-9ede3268b8bf}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="電話番号（夜）" languagecode="1041" />
+                        </labels>
+                        <control id="ya_phonenight" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_phonenight" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{f7c4a288-7ca5-4a22-9dd7-845b2536b18f}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="FAX" languagecode="1041" />
+                        </labels>
+                        <control id="ya_fax" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_fax" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{b0143d16-69ca-4cea-a264-f43f0a3ac065}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="ホームページ" languagecode="1041" />
+                        </labels>
+                        <control id="ya_website" classid="{71716B6C-711E-476C-8AB8-5D11542BFB47}" datafieldname="ya_website" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{4efd571e-a6de-41fa-bed2-491820bcbb97}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="診療科目" languagecode="1041" />
+                        </labels>
+                        <control id="ya_services" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="ya_services" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{6925ece1-6d87-50aa-b7ec-14e917772e93}" locklevel="0" colspan="1" rowspan="1">
+                        <labels><label description="診療科目（複数）" languagecode="1041" /></labels>
+                        <control id="ya_servicelist" classid="{4AA28AB7-9C13-4F57-A73D-AD894D048B5F}" datafieldname="ya_servicelist" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{affb1f4d-2160-40d7-9811-3be618516314}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="休診日" languagecode="1041" />
+                        </labels>
+                        <control id="ya_closeddays" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_closeddays" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell locklevel="0" id="{72728669-feee-4697-8b61-2dcd24df57ce}" rowspan="4" colspan="1" auto="false">
+                        <labels>
+                          <label description="診療時間" languagecode="1041" />
+                        </labels>
+                        <control indicationOfSubgrid="true" id="Subgrid_new_1" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}">
+                          <parameters>
+                            <RecordsPerPage>4</RecordsPerPage>
+                            <AutoExpand>Fixed</AutoExpand>
+                            <EnableQuickFind>false</EnableQuickFind>
+                            <EnableViewPicker>false</EnableViewPicker>
+                            <EnableChartPicker>true</EnableChartPicker>
+                            <ChartGridMode>All</ChartGridMode>
+                            <TargetEntityType>ya_businesshour</TargetEntityType>
+                            <ViewId>{265302DA-4D8F-408B-94ED-A35AC81E764C}</ViewId>
+                            <ViewIds>{265302DA-4D8F-408B-94ED-A35AC81E764C}</ViewIds>
+                            <RelationshipName>ya_BusinessHour_ya_MedicalInstitution_ya_</RelationshipName>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                    <row />
+                    <row />
+                    <row />
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{5f038219-c7c4-4066-9406-341cf9b3b654}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{c49c0a30-b128-4023-9b3e-ea7b3a406dee}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{b41f3702-3c34-46cb-b09c-921d94c0ea8c}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{2faa7088-0f1d-4175-9660-032d7636bb31}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{94e1ceef-300a-4c31-843e-5e1d3ad8e4f4}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{74de757d-1350-4a4c-84e4-918c3a441f4f}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{f0eb2fa6-1ac0-4149-964f-4504416e74fb}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{d5b3694a-998d-43d3-9ff9-24b3b273afbf}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="情報" languagecode="1041" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="このエンティティ用のフォームです。" languagecode="1041" />
+    </Descriptions>
+  </systemform>
+</forms>

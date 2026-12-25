@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{265302da-4d8f-408b-94ed-a35ac81e764c}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ya_id" select="1" icon="1" preview="1">
+        <row name="result" id="ya_businesshourid">
+          <cell name="ya_medicalinstitution" width="134" />
+          <cell name="ya_service" width="100" />
+          <cell name="ya_pharmacy" width="100" />
+          <cell name="ya_dayofweek" width="100" />
+          <cell name="ya_starttime" width="100" />
+          <cell name="ya_endtime" width="100" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ya_businesshour">
+          <attribute name="ya_businesshourid" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="ya_medicalinstitution" />
+          <attribute name="ya_service" />
+          <attribute name="ya_pharmacy" />
+          <attribute name="ya_dayofweek" />
+          <attribute name="ya_starttime" />
+          <attribute name="ya_endtime" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="アクティブなBusinessHours" languagecode="1041" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>
